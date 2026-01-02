@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details - Shree Gopal Agency</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    </nav>
+
+    <main class="container my-5">
+        
+        <div id="breadcrumb-container" class="mb-4"></div>
+
+        <div id="product-detail-content" class="mb-5">
+            <!-- Image slider will be dynamically inserted here by app.js -->
+        </div>
+        
+        <div id="product-tabs">
+            <ul class="nav nav-tabs" id="myTab" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="description-tab" data-bs-toggle="tab" data-bs-target="#description-pane" type="button" role="tab" aria-controls="description-pane" aria-selected="true">Description</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="specs-tab" data-bs-toggle="tab" data-bs-target="#specs-pane" type="button" role="tab" aria-controls="specs-pane" aria-selected="false">Specifications</button>
+                </li>
+            </ul>
+            <div class="tab-content bg-dark-tint p-4 border border-secondary border-top-0 rounded-bottom" id="myTabContent">
+                <div class="tab-pane fade show active" id="description-pane" role="tabpanel" aria-labelledby="description-tab" tabindex="0">
+                </div>
+                <div class="tab-pane fade" id="specs-pane" role="tabpanel" aria-labelledby="specs-tab" tabindex="0">
+                </div>
+            </div>
+        </div>
+
+        <section class="mt-5 pt-5">
+            <h2 class="section-title">You Might Also Like</h2>
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4 mt-4" id="related-products-grid">
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer" style="background: linear-gradient(135deg, #2d3436 0%, #1e272e 100%); color: #ffffff; padding: 4rem 0 2rem; margin-top: 4rem;">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Company Info -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="mb-3">
+                        <img src="assets/images/logo.png" alt="Shree Gopal Agency Logo" style="height: 50px; background: #dfe6e9; padding: 5px 15px; border-radius: 5px;">
+                    </div>
+                    <h5 style="color: #ffd700 !important; font-weight: 700; margin-bottom: 1rem;">Shree Gopal Agency</h5>
+                    <p style="color: #b2bec3; line-height: 1.8;">Your trusted partner for quality stationery and office supplies. Serving customers with excellence since our establishment.</p>
+                </div>
+
+                <!-- Contact Information -->
+                <div class="col-lg-4 col-md-6">
+                    <h5 style="color: #ffd700 !important; font-weight: 700; margin-bottom: 1.5rem;">Contact Us</h5>
+                    <div class="contact-info" style="color: #dfe6e9;">
+                        <div class="d-flex align-items-start mb-3">
+                            <i class="bi bi-geo-alt-fill me-3 mt-1" style="color: #ffd700 !important; font-size: 1.2rem;"></i>
+                            <div>
+                                <strong style="color: #ffffff;">Address:</strong><br>
+                                B/51, Shanti Ganga Apt,<br>
+                                Station Road, Bhayandar (East),<br>
+                                Thane - 401105
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="bi bi-telephone-fill me-3" style="color: #ffd700 !important; font-size: 1.2rem;"></i>
+                            <div>
+                                <a href="tel:+917021150552" style="color: #dfe6e9; text-decoration: none;">7021150552</a> | 
+                                <a href="tel:+918369026196" style="color: #dfe6e9; text-decoration: none;">8369026196</a>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="bi bi-envelope-fill me-3" style="color: #ffd700 !important; font-size: 1.2rem;"></i>
+                            <a href="mailto:shreegopalagency@gmail.com" style="color: #dfe6e9; text-decoration: none;">shreegopalagency@gmail.com</a>
+                        </div>
+                        <div class="d-flex align-items-start">
+                            <i class="bi bi-clock-fill me-3 mt-1" style="color: #ffd700 !important; font-size: 1.2rem;"></i>
+                            <div>
+                                <strong style="color: #ffffff;">Working Hours:</strong><br>
+                                Tuesday to Sunday: 10 AM - 11 PM
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Links & Categories -->
+                <div class="col-lg-4 col-md-12">
+                    <div class="row">
+                        <div class="col-6">
+                            <h5 style="color: #ffd700 !important; font-weight: 700; margin-bottom: 1.5rem;">Quick Links</h5>
+                            <ul class="list-unstyled">
+                                <li class="mb-2"><a href="index.html" style="color: #dfe6e9; text-decoration: none; transition: all 0.3s;">Home</a></li>
+                                <li class="mb-2"><a href="products.html" style="color: #dfe6e9; text-decoration: none; transition: all 0.3s;">Products</a></li>
+                                <li class="mb-2"><a href="login.html" style="color: #dfe6e9; text-decoration: none; transition: all 0.3s;">Login</a></li>
+                                <li class="mb-2"><a href="register.html" style="color: #dfe6e9; text-decoration: none; transition: all 0.3s;">Register</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-6">
+                            <h5 style="color: #ffd700 !important; font-weight: 700; margin-bottom: 1.5rem;">Categories</h5>
+                            <ul class="list-unstyled">
+                                <li class="mb-2"><a href="products.html?category=Academic" style="color: #dfe6e9; text-decoration: none; transition: all 0.3s;">Academic</a></li>
+                                <li class="mb-2"><a href="products.html?category=Office" style="color: #dfe6e9; text-decoration: none; transition: all 0.3s;">Office</a></li>
+                                <li class="mb-2"><a href="products.html?category=Art & Craft" style="color: #dfe6e9; text-decoration: none; transition: all 0.3s;">Art & Craft</a></li>
+                                <li class="mb-2"><a href="products.html?category=Decoration" style="color: #dfe6e9; text-decoration: none; transition: all 0.3s;">Decoration</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <hr style="border-color: #636e72; margin: 3rem 0 2rem;">
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="mb-0" style="color: #b2bec3;">&copy; 2025 Shree Gopal Agency. All Rights Reserved.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end mt-2 mt-md-0">
+                    <p class="mb-0" style="color: #b2bec3;">Designed with <span style="color: #e74c3c;">❤</span> for quality stationery needs</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-auth.js"></script>
+    <script src="firebase-config.js"></script>
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
